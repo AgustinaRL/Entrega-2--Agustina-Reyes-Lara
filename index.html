@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Test Vocacional</title>
+  <link rel="stylesheet" href="estilos.css" />
+   
+</head>
+<body>
+  <main class="container">
+    <h1>Test Vocacional </h1>
+
+    <form id="testForm">
+
+      <label for="nombre">¿Cuál es tu nombre?</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="off" />
+
+      <section class="pregunta">
+        <p>¿Te gusta ayudar a otras personas?</p>
+        <select name="interesSocial" required>
+          <option value="">-- Elegí una opción --</option>
+          <option value="0">Nada</option>
+          <option value="1">Poco</option>
+          <option value="2">Moderado</option>
+          <option value="3">Mucho</option>
+        </select>
+      </section>
+
+      <section class="pregunta">
+        <p>¿Te interesa cómo funcionan las cosas o resolver problemas técnicos?</p>
+        <select name="interesTecnico" required>
+          <option value="">-- Elegí una opción --</option>
+          <option value="0">Nada</option>
+          <option value="1">Poco</option>
+          <option value="2">Moderado</option>
+          <option value="3">Mucho</option>
+        </select>
+      </section>
+
+      <section class="pregunta">
+        <p>¿Disfrutás crear cosas como dibujos, textos, diseños?</p>
+        <select name="interesCreativo" required>
+          <option value="">-- Elegí una opción --</option>
+          <option value="0">Nada</option>
+          <option value="1">Poco</option>
+          <option value="2">Moderado</option>
+          <option value="3">Mucho</option>
+        </select>
+      </section>
+
+      <button type="submit">Evaluar</button>
+    </form>
+
+    <section id="resultado" aria-live="polite"></section>
+  </main>
+
+ <script src="simulador.js"></script>
+</body>
+</html>
